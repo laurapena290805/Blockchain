@@ -1,0 +1,13 @@
+{
+  "fecha": "2026-11-25T05:50:02+00:00",
+  "archivo": "evidencia.txt",
+  "responsable": "penal",
+  "equipo": "LauraPenaloza",
+  "resultado": "CADENA_COMPROMETIDA",
+  "motivo": "el bloque #2 no coincide con el ancla externa (cadena reescrita)",
+  "registrado": null,
+  "actual": null,
+  "campos_modificados": [],
+  "bloque_referencia": null,
+  "bloque_verificacion": null
+}

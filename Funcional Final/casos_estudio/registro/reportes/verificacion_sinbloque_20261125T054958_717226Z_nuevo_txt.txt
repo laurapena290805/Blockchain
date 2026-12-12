@@ -1,0 +1,8 @@
+REPORTE DE VERIFICACIÓN DE INTEGRIDAD
+============================================================
+Fecha (UTC):        2026-11-25T05:49:58+00:00
+Archivo:            nuevo.txt
+Responsable:        penal (LauraPenaloza)
+Resultado:          SIN_REGISTRO
+                    El archivo no tiene un registro previo en la cadena
+Motivo:             no hay un registro con ese nombre ni con ese contenido

@@ -1,0 +1,19 @@
+REPORTE DE VERIFICACIÓN DE INTEGRIDAD
+============================================================
+Fecha (UTC):        2026-11-25T05:49:52+00:00
+Archivo:            evidencia.txt
+Responsable:        penal (LauraPenaloza)
+Resultado:          CONTENIDO_ALTERADO
+                    ALERTA: el contenido del archivo fue alterado
+
+Registrado en el bloque #1
+  hash_contenido:   9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9
+  hash_metadatos:   a128ef4a9b1250345d0d8dd94f22744442909b6543230f0cffd290dff4561c26
+Estado actual
+  hash_contenido:   3ddb46dbd7ca3495209e5baf3eecccd110e896b686b6adfe98577d28543b4559
+  hash_metadatos:   2021d075bbb03e53a47ecf5bc7bd0d1deb3d8d23280a77c7491b1453a75074b4
+
+Metadatos modificados:
+  fecha_modificacion   2026-11-01T12:00:00+00:00  ->  2026-11-25T05:49:52+00:00
+
+Esta verificación quedó registrada en el bloque #4.

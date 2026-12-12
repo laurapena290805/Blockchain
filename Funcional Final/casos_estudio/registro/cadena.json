@@ -1,0 +1,374 @@
+[
+  {
+    "indice": 0,
+    "fecha_registro": "2026-11-25T05:49:50+00:00",
+    "accion": "GENESIS",
+    "archivo": "-",
+    "hash_anterior": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash_bloque": "2766f226334bf8f2a6a30ec0620cb572cae6db7df9ce5c2ef2b77f9d643da96c"
+  },
+  {
+    "indice": 1,
+    "fecha_registro": "2026-11-25T05:49:51+00:00",
+    "accion": "REGISTRO",
+    "archivo": "evidencia.txt",
+    "hash_contenido": "9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9",
+    "metadatos": {
+      "nombre": "evidencia.txt",
+      "extension": ".txt",
+      "tamano_bytes": 116,
+      "fecha_modificacion": "2026-11-01T12:00:00+00:00",
+      "tipo_mime": "text/plain"
+    },
+    "hash_metadatos": "a128ef4a9b1250345d0d8dd94f22744442909b6543230f0cffd290dff4561c26",
+    "responsable": "Investigador",
+    "equipo": "LauraPenaloza",
+    "hash_anterior": "2766f226334bf8f2a6a30ec0620cb572cae6db7df9ce5c2ef2b77f9d643da96c",
+    "hash_bloque": "1baa7b4070262e83e83da114e10a84aff782545bee31ae8a675935b35a536aea"
+  },
+  {
+    "indice": 2,
+    "fecha_registro": "2026-11-25T05:49:51+00:00",
+    "accion": "REGISTRO",
+    "archivo": "foto.bin",
+    "hash_contenido": "9bf2f95779a03e0e5410f6f0793ee422a392b555b9f380113ea9c2c5e097871b",
+    "metadatos": {
+      "nombre": "foto.bin",
+      "extension": ".bin",
+      "tamano_bytes": 1048576,
+      "fecha_modificacion": "2026-11-01T12:00:00+00:00",
+      "tipo_mime": "application/octet-stream"
+    },
+    "hash_metadatos": "72168ea4337f6dbcb9df05cd6dda0ea14af746a7550ffe6bf59c553684a895f7",
+    "responsable": "Investigador",
+    "equipo": "LauraPenaloza",
+    "hash_anterior": "1baa7b4070262e83e83da114e10a84aff782545bee31ae8a675935b35a536aea",
+    "hash_bloque": "d3fef0bd1b2a2560c7f571aeb441e777a902b7f74e781f8f18d56e4004c6e6ce"
+  },
+  {
+    "indice": 3,
+    "fecha_registro": "2026-11-25T05:49:51+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "evidencia.txt",
+    "hash_contenido": "9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9",
+    "metadatos": {
+      "nombre": "evidencia.txt",
+      "extension": ".txt",
+      "tamano_bytes": 116,
+      "fecha_modificacion": "2026-11-01T12:00:00+00:00",
+      "tipo_mime": "text/plain"
+    },
+    "hash_metadatos": "a128ef4a9b1250345d0d8dd94f22744442909b6543230f0cffd290dff4561c26",
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "INTEGRO",
+    "campos_modificados": [],
+    "bloque_referencia": 1,
+    "hash_anterior": "d3fef0bd1b2a2560c7f571aeb441e777a902b7f74e781f8f18d56e4004c6e6ce",
+    "hash_bloque": "ef580e91b42bdf33e4c350ded507a351e65192549a3bfd200269d1b4b23862aa"
+  },
+  {
+    "indice": 4,
+    "fecha_registro": "2026-11-25T05:49:52+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "evidencia.txt",
+    "hash_contenido": "3ddb46dbd7ca3495209e5baf3eecccd110e896b686b6adfe98577d28543b4559",
+    "metadatos": {
+      "nombre": "evidencia.txt",
+      "extension": ".txt",
+      "tamano_bytes": 116,
+      "fecha_modificacion": "2026-11-25T05:49:52+00:00",
+      "tipo_mime": "text/plain"
+    },
+    "hash_metadatos": "2021d075bbb03e53a47ecf5bc7bd0d1deb3d8d23280a77c7491b1453a75074b4",
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "CONTENIDO_ALTERADO",
+    "campos_modificados": [
+      "fecha_modificacion"
+    ],
+    "bloque_referencia": 1,
+    "hash_anterior": "ef580e91b42bdf33e4c350ded507a351e65192549a3bfd200269d1b4b23862aa",
+    "hash_bloque": "0db99b70173fb7709e4954667a13714c4319359b3a0f505e60a6311267e5fc86"
+  },
+  {
+    "indice": 5,
+    "fecha_registro": "2026-11-25T05:49:52+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "evidencia.txt",
+    "hash_contenido": "3d487f852c1d94c713769de2998f20fbf67cd333068c94fdfc2b3da33e3ec75a",
+    "metadatos": {
+      "nombre": "evidencia.txt",
+      "extension": ".txt",
+      "tamano_bytes": 32,
+      "fecha_modificacion": "2026-11-25T05:49:52+00:00",
+      "tipo_mime": "text/plain"
+    },
+    "hash_metadatos": "930489153dd90bce6609e0043a3c4bc25618d1e764c9a8ea26287036951297b5",
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "CONTENIDO_ALTERADO",
+    "campos_modificados": [
+      "fecha_modificacion",
+      "tamano_bytes"
+    ],
+    "bloque_referencia": 1,
+    "hash_anterior": "0db99b70173fb7709e4954667a13714c4319359b3a0f505e60a6311267e5fc86",
+    "hash_bloque": "9028b1a3e0922e86bb0e748bb4a899210524b12e87eb11e1a655e022d10e39bf"
+  },
+  {
+    "indice": 6,
+    "fecha_registro": "2026-11-25T05:49:53+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "evidencia.txt",
+    "hash_contenido": "c690d6f106b27e5315cef04b941713ab7a1b865fdf26dda0711b5e80f9cde45a",
+    "metadatos": {
+      "nombre": "evidencia.txt",
+      "extension": ".txt",
+      "tamano_bytes": 117,
+      "fecha_modificacion": "2026-11-25T05:49:52+00:00",
+      "tipo_mime": "text/plain"
+    },
+    "hash_metadatos": "0d09498cf8e3b900d1de344d3a4b8eea163e70877c617162e28db8cc282ab020",
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "CONTENIDO_ALTERADO",
+    "campos_modificados": [
+      "fecha_modificacion",
+      "tamano_bytes"
+    ],
+    "bloque_referencia": 1,
+    "hash_anterior": "9028b1a3e0922e86bb0e748bb4a899210524b12e87eb11e1a655e022d10e39bf",
+    "hash_bloque": "469f3a019bfec8e4e58faf52528ee22d8606f02fc2cca6ccf125c24ff8ff878e"
+  },
+  {
+    "indice": 7,
+    "fecha_registro": "2026-11-25T05:49:53+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "evidencia.txt",
+    "hash_contenido": "3ddb46dbd7ca3495209e5baf3eecccd110e896b686b6adfe98577d28543b4559",
+    "metadatos": {
+      "nombre": "evidencia.txt",
+      "extension": ".txt",
+      "tamano_bytes": 116,
+      "fecha_modificacion": "2026-11-01T12:00:00+00:00",
+      "tipo_mime": "text/plain"
+    },
+    "hash_metadatos": "a128ef4a9b1250345d0d8dd94f22744442909b6543230f0cffd290dff4561c26",
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "CONTENIDO_ALTERADO",
+    "campos_modificados": [],
+    "bloque_referencia": 1,
+    "hash_anterior": "469f3a019bfec8e4e58faf52528ee22d8606f02fc2cca6ccf125c24ff8ff878e",
+    "hash_bloque": "cd16138738da85165574f8363dd880fe93ab5f67da1ea3597761b9d00ea3b1ef"
+  },
+  {
+    "indice": 8,
+    "fecha_registro": "2026-11-25T05:49:53+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "foto.bin",
+    "hash_contenido": "d88fb84269adff84fc37396fae74d36ae65c64ba8ae4cb2adab9445bb8f2a6e2",
+    "metadatos": {
+      "nombre": "foto.bin",
+      "extension": ".bin",
+      "tamano_bytes": 1048576,
+      "fecha_modificacion": "2026-11-01T12:00:00+00:00",
+      "tipo_mime": "application/octet-stream"
+    },
+    "hash_metadatos": "72168ea4337f6dbcb9df05cd6dda0ea14af746a7550ffe6bf59c553684a895f7",
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "CONTENIDO_ALTERADO",
+    "campos_modificados": [],
+    "bloque_referencia": 2,
+    "hash_anterior": "cd16138738da85165574f8363dd880fe93ab5f67da1ea3597761b9d00ea3b1ef",
+    "hash_bloque": "99971a89d0b9096cc20138f59d2ad665ffc0867b267ad9c4843314630ca1dc72"
+  },
+  {
+    "indice": 9,
+    "fecha_registro": "2026-11-25T05:49:54+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "evidencia.txt",
+    "hash_contenido": "9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9",
+    "metadatos": {
+      "nombre": "evidencia.txt",
+      "extension": ".txt",
+      "tamano_bytes": 116,
+      "fecha_modificacion": "2026-10-02T12:00:00+00:00",
+      "tipo_mime": "text/plain"
+    },
+    "hash_metadatos": "12fdc3c05160729d10c19170adee4f498f29919c8c96f2b4f70ccb7f0bf86bd7",
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "METADATOS_MODIFICADOS",
+    "campos_modificados": [
+      "fecha_modificacion"
+    ],
+    "bloque_referencia": 1,
+    "hash_anterior": "99971a89d0b9096cc20138f59d2ad665ffc0867b267ad9c4843314630ca1dc72",
+    "hash_bloque": "12bdc52df7dbfcacf9397c0d2fd8f6e07c9f02d58361b70db342b6d6fdd9fd4e"
+  },
+  {
+    "indice": 10,
+    "fecha_registro": "2026-11-25T05:49:54+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "evidencia_final.txt",
+    "hash_contenido": "9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9",
+    "metadatos": {
+      "nombre": "evidencia_final.txt",
+      "extension": ".txt",
+      "tamano_bytes": 116,
+      "fecha_modificacion": "2026-11-01T12:00:00+00:00",
+      "tipo_mime": "text/plain"
+    },
+    "hash_metadatos": "6c8e076f0c009b6fd3467d9e9cefbcb4ca32cd97b50ca4d0b503273f72745743",
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "METADATOS_MODIFICADOS",
+    "campos_modificados": [
+      "nombre"
+    ],
+    "bloque_referencia": 1,
+    "hash_anterior": "12bdc52df7dbfcacf9397c0d2fd8f6e07c9f02d58361b70db342b6d6fdd9fd4e",
+    "hash_bloque": "ddea8a8da0d100e8ea1566474a8da4f4ac2f76b9b24e7c7118b533b2dcfd9cf9"
+  },
+  {
+    "indice": 11,
+    "fecha_registro": "2026-11-25T05:49:55+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "evidencia.pdf",
+    "hash_contenido": "9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9",
+    "metadatos": {
+      "nombre": "evidencia.pdf",
+      "extension": ".pdf",
+      "tamano_bytes": 116,
+      "fecha_modificacion": "2026-11-01T12:00:00+00:00",
+      "tipo_mime": "application/pdf"
+    },
+    "hash_metadatos": "3bde20db079fbc002bd2561d7dffb8abd3b458306529e774ce1ae9da34e61848",
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "METADATOS_MODIFICADOS",
+    "campos_modificados": [
+      "extension",
+      "nombre",
+      "tipo_mime"
+    ],
+    "bloque_referencia": 1,
+    "hash_anterior": "ddea8a8da0d100e8ea1566474a8da4f4ac2f76b9b24e7c7118b533b2dcfd9cf9",
+    "hash_bloque": "086c42e27b8ce69651427a7eddd9f96ae4e8dcaf51e2ac7a33c5bbd7188c358d"
+  },
+  {
+    "indice": 12,
+    "fecha_registro": "2026-11-25T05:49:55+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "evidencia.txt",
+    "hash_contenido": "9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9",
+    "metadatos": {
+      "nombre": "evidencia.txt",
+      "extension": ".txt",
+      "tamano_bytes": 116,
+      "fecha_modificacion": "2026-11-25T05:49:55+00:00",
+      "tipo_mime": "text/plain"
+    },
+    "hash_metadatos": "f2d9d496cfd7ebf4070d8c565089abcc8acb89a7110d4422a00a1cb33da6afa0",
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "METADATOS_MODIFICADOS",
+    "campos_modificados": [
+      "fecha_modificacion"
+    ],
+    "bloque_referencia": 1,
+    "hash_anterior": "086c42e27b8ce69651427a7eddd9f96ae4e8dcaf51e2ac7a33c5bbd7188c358d",
+    "hash_bloque": "60ed053aa680f7b092c98b63dec7ba280ee55bbe4417bc943319f052049fe3d3"
+  },
+  {
+    "indice": 13,
+    "fecha_registro": "2026-11-25T05:49:56+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "evidencia.txt",
+    "hash_contenido": "9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9",
+    "metadatos": {
+      "nombre": "evidencia.txt",
+      "extension": ".txt",
+      "tamano_bytes": 116,
+      "fecha_modificacion": "2026-11-01T12:00:00+00:00",
+      "tipo_mime": "text/plain"
+    },
+    "hash_metadatos": "a128ef4a9b1250345d0d8dd94f22744442909b6543230f0cffd290dff4561c26",
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "INTEGRO",
+    "campos_modificados": [],
+    "bloque_referencia": 1,
+    "hash_anterior": "60ed053aa680f7b092c98b63dec7ba280ee55bbe4417bc943319f052049fe3d3",
+    "hash_bloque": "cbe2dcb3b257df3ff2109256e8e8dfad67e666d7bc92aae12aa9f55cd4b7728d"
+  },
+  {
+    "indice": 14,
+    "fecha_registro": "2026-11-25T05:49:56+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "evidencia.txt",
+    "hash_contenido": "9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9",
+    "metadatos": {
+      "nombre": "evidencia.txt",
+      "extension": ".txt",
+      "tamano_bytes": 116,
+      "fecha_modificacion": "2026-11-25T05:49:56+00:00",
+      "tipo_mime": "text/plain"
+    },
+    "hash_metadatos": "e2ce53245f3199f3555045dab6528000a4951f83c4e497d0bfc840b2bd7a12b1",
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "METADATOS_MODIFICADOS",
+    "campos_modificados": [
+      "fecha_modificacion"
+    ],
+    "bloque_referencia": 1,
+    "hash_anterior": "cbe2dcb3b257df3ff2109256e8e8dfad67e666d7bc92aae12aa9f55cd4b7728d",
+    "hash_bloque": "67add57c8c956a8310f8976b08cbe0e39d6ebd35efa7da3d66dc3877bce8be65"
+  },
+  {
+    "indice": 15,
+    "fecha_registro": "2026-11-25T05:49:57+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "informe.txt",
+    "hash_contenido": "f85ddac57c5ddc6945de1f2c75f810122101d55cb642c56f9d9ea3fbd4acc01d",
+    "metadatos": {
+      "nombre": "informe.txt",
+      "extension": ".txt",
+      "tamano_bytes": 133,
+      "fecha_modificacion": "2026-11-25T05:49:56+00:00",
+      "tipo_mime": "text/plain"
+    },
+    "hash_metadatos": "e5626a5f7faa13e65e196a2b5ce71cf300a36b702b6d8822981c5706727f62d7",
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "CONTENIDO_ALTERADO",
+    "campos_modificados": [
+      "fecha_modificacion",
+      "nombre",
+      "tamano_bytes"
+    ],
+    "bloque_referencia": 1,
+    "hash_anterior": "67add57c8c956a8310f8976b08cbe0e39d6ebd35efa7da3d66dc3877bce8be65",
+    "hash_bloque": "57cda90bc8b6aa00748dff748eaca78e971c9871786e71ec4ac95f15132a2242"
+  },
+  {
+    "indice": 16,
+    "fecha_registro": "2026-11-25T05:49:57+00:00",
+    "accion": "VERIFICACION",
+    "archivo": "evidencia.txt",
+    "hash_contenido": null,
+    "metadatos": null,
+    "hash_metadatos": null,
+    "responsable": "penal",
+    "equipo": "LauraPenaloza",
+    "resultado": "ARCHIVO_NO_ENCONTRADO",
+    "campos_modificados": [],
+    "bloque_referencia": 1,
+    "hash_anterior": "57cda90bc8b6aa00748dff748eaca78e971c9871786e71ec4ac95f15132a2242",
+    "hash_bloque": "6fd071c885773bc6c82624d716390b797b59645cb7e0e8f056a4205a4fe008e7"
+  }
+]

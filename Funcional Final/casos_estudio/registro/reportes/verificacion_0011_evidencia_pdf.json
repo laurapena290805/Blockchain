@@ -1,0 +1,49 @@
+{
+  "fecha": "2026-11-25T05:49:55+00:00",
+  "archivo": "evidencia.pdf",
+  "responsable": "penal",
+  "equipo": "LauraPenaloza",
+  "resultado": "METADATOS_MODIFICADOS",
+  "motivo": null,
+  "registrado": {
+    "hash_contenido": "9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9",
+    "hash_metadatos": "a128ef4a9b1250345d0d8dd94f22744442909b6543230f0cffd290dff4561c26",
+    "metadatos": {
+      "nombre": "evidencia.txt",
+      "extension": ".txt",
+      "tamano_bytes": 116,
+      "fecha_modificacion": "2026-11-01T12:00:00+00:00",
+      "tipo_mime": "text/plain"
+    }
+  },
+  "actual": {
+    "hash_contenido": "9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9",
+    "hash_metadatos": "3bde20db079fbc002bd2561d7dffb8abd3b458306529e774ce1ae9da34e61848",
+    "metadatos": {
+      "nombre": "evidencia.pdf",
+      "extension": ".pdf",
+      "tamano_bytes": 116,
+      "fecha_modificacion": "2026-11-01T12:00:00+00:00",
+      "tipo_mime": "application/pdf"
+    }
+  },
+  "campos_modificados": [
+    {
+      "campo": "extension",
+      "registrado": ".txt",
+      "actual": ".pdf"
+    },
+    {
+      "campo": "nombre",
+      "registrado": "evidencia.txt",
+      "actual": "evidencia.pdf"
+    },
+    {
+      "campo": "tipo_mime",
+      "registrado": "text/plain",
+      "actual": "application/pdf"
+    }
+  ],
+  "bloque_referencia": 1,
+  "bloque_verificacion": 11
+}

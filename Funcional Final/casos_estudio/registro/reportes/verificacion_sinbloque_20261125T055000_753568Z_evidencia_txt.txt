@@ -1,0 +1,8 @@
+REPORTE DE VERIFICACIÓN DE INTEGRIDAD
+============================================================
+Fecha (UTC):        2026-11-25T05:50:00+00:00
+Archivo:            evidencia.txt
+Responsable:        penal (LauraPenaloza)
+Resultado:          CADENA_COMPROMETIDA
+                    ALERTA: la cadena de registro fue manipulada; no es confiable
+Motivo:             contenido del bloque #1 alterado

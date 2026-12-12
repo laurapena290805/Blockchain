@@ -1,0 +1,218 @@
+=== Preparación: registro de los archivos de prueba ===
+$ python prototipo.py registrar archivos/evidencia.txt --responsable Investigador
+[REGISTRO] evidencia.txt -> bloque #1
+  hash_contenido : 9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9
+  hash_metadatos : a128ef4a9b1250345d0d8dd94f22744442909b6543230f0cffd290dff4561c26
+  tama�o         : 116 bytes
+  modificado     : 2026-11-01T12:00:00+00:00
+  hash_bloque    : 1baa7b4070262e83e83da114e10a84aff782545bee31ae8a675935b35a536aea
+
+$ python prototipo.py registrar archivos/foto.bin --responsable Investigador
+[REGISTRO] foto.bin -> bloque #2
+  hash_contenido : 9bf2f95779a03e0e5410f6f0793ee422a392b555b9f380113ea9c2c5e097871b
+  hash_metadatos : 72168ea4337f6dbcb9df05cd6dda0ea14af746a7550ffe6bf59c553684a895f7
+  tama�o         : 1048576 bytes
+  modificado     : 2026-11-01T12:00:00+00:00
+  hash_bloque    : d3fef0bd1b2a2560c7f571aeb441e777a902b7f74e781f8f18d56e4004c6e6ce
+
+$ python prototipo.py anclar
+[ANCLA] 2:d3fef0bd1b2a2560c7f571aeb441e777a902b7f74e781f8f18d56e4004c6e6ce
+  Guardada en registro\ancla_externa.txt
+  Copie este texto FUERA del equipo (correo, documento impreso y firmado,
+  repositorio p�blico). Mientras est� solo en esta carpeta no protege nada.
+
+
+=== C01 Archivo sin cambios ===
+$ python prototipo.py verificar archivos/evidencia.txt
+[VERIFICACI�N] evidencia.txt
+  registrado en el bloque #1
+  Resultado: INTEGRO
+  INTEGRIDAD CONFIRMADA: contenido y metadatos sin cambios
+  Reporte: registro\reportes\verificacion_0003_evidencia_txt.txt
+
+
+=== C02 Edición de un carácter ===
+$ python prototipo.py verificar archivos/evidencia.txt
+[VERIFICACI�N] evidencia.txt
+  registrado en el bloque #1
+  Resultado: CONTENIDO_ALTERADO
+  ALERTA: el contenido del archivo fue alterado
+    - fecha_modificacion: 2026-11-01T12:00:00+00:00 -> 2026-11-25T05:49:52+00:00
+  Reporte: registro\reportes\verificacion_0004_evidencia_txt.txt
+
+
+=== C03 Sustitución completa con el mismo nombre ===
+$ python prototipo.py verificar archivos/evidencia.txt
+[VERIFICACI�N] evidencia.txt
+  registrado en el bloque #1
+  Resultado: CONTENIDO_ALTERADO
+  ALERTA: el contenido del archivo fue alterado
+    - fecha_modificacion: 2026-11-01T12:00:00+00:00 -> 2026-11-25T05:49:52+00:00
+    - tamano_bytes: 116 -> 32
+  Reporte: registro\reportes\verificacion_0005_evidencia_txt.txt
+
+
+=== C04 Un espacio invisible al final ===
+$ python prototipo.py verificar archivos/evidencia.txt
+[VERIFICACI�N] evidencia.txt
+  registrado en el bloque #1
+  Resultado: CONTENIDO_ALTERADO
+  ALERTA: el contenido del archivo fue alterado
+    - fecha_modificacion: 2026-11-01T12:00:00+00:00 -> 2026-11-25T05:49:52+00:00
+    - tamano_bytes: 116 -> 117
+  Reporte: registro\reportes\verificacion_0006_evidencia_txt.txt
+
+
+=== C05 Edición ocultando el rastro (mismo tamaño y fecha original) ===
+$ python prototipo.py verificar archivos/evidencia.txt
+[VERIFICACI�N] evidencia.txt
+  registrado en el bloque #1
+  Resultado: CONTENIDO_ALTERADO
+  ALERTA: el contenido del archivo fue alterado
+  Reporte: registro\reportes\verificacion_0007_evidencia_txt.txt
+
+
+=== C06 Binario de 1 MB con un bit invertido (fecha restaurada) ===
+$ python prototipo.py verificar archivos/foto.bin
+[VERIFICACI�N] foto.bin
+  registrado en el bloque #2
+  Resultado: CONTENIDO_ALTERADO
+  ALERTA: el contenido del archivo fue alterado
+  Reporte: registro\reportes\verificacion_0008_foto_bin.txt
+
+
+=== C07 Solo cambia la fecha de modificación ===
+$ python prototipo.py verificar archivos/evidencia.txt
+[VERIFICACI�N] evidencia.txt
+  registrado en el bloque #1
+  Resultado: METADATOS_MODIFICADOS
+  CONTENIDO �NTEGRO, pero cambiaron metadatos del archivo
+    - fecha_modificacion: 2026-11-01T12:00:00+00:00 -> 2026-10-02T12:00:00+00:00
+  Reporte: registro\reportes\verificacion_0009_evidencia_txt.txt
+
+
+=== C08 Archivo renombrado ===
+$ python prototipo.py verificar archivos/evidencia_final.txt
+[VERIFICACI�N] evidencia_final.txt
+  registrado en el bloque #1
+  Resultado: METADATOS_MODIFICADOS
+  CONTENIDO �NTEGRO, pero cambiaron metadatos del archivo
+    - nombre: evidencia.txt -> evidencia_final.txt
+  Reporte: registro\reportes\verificacion_0010_evidencia_final_txt.txt
+
+
+=== C09 Cambio de extensión .txt -> .pdf ===
+$ python prototipo.py verificar archivos/evidencia.pdf
+[VERIFICACI�N] evidencia.pdf
+  registrado en el bloque #1
+  Resultado: METADATOS_MODIFICADOS
+  CONTENIDO �NTEGRO, pero cambiaron metadatos del archivo
+    - extension: .txt -> .pdf
+    - nombre: evidencia.txt -> evidencia.pdf
+    - tipo_mime: text/plain -> application/pdf
+  Reporte: registro\reportes\verificacion_0011_evidencia_pdf.txt
+
+
+=== C10 Copia simple a otra carpeta (fecha nueva) ===
+$ python prototipo.py verificar archivos/usb/evidencia.txt
+[VERIFICACI�N] evidencia.txt
+  registrado en el bloque #1
+  Resultado: METADATOS_MODIFICADOS
+  CONTENIDO �NTEGRO, pero cambiaron metadatos del archivo
+    - fecha_modificacion: 2026-11-01T12:00:00+00:00 -> 2026-11-25T05:49:55+00:00
+  Reporte: registro\reportes\verificacion_0012_evidencia_txt.txt
+
+
+=== C11 Copia que conserva las fechas ===
+$ python prototipo.py verificar archivos/usb/evidencia.txt
+[VERIFICACI�N] evidencia.txt
+  registrado en el bloque #1
+  Resultado: INTEGRO
+  INTEGRIDAD CONFIRMADA: contenido y metadatos sin cambios
+  Reporte: registro\reportes\verificacion_0013_evidencia_txt.txt
+
+
+=== C12 Contenido restaurado sin restaurar la fecha ===
+$ python prototipo.py verificar archivos/evidencia.txt
+[VERIFICACI�N] evidencia.txt
+  registrado en el bloque #1
+  Resultado: METADATOS_MODIFICADOS
+  CONTENIDO �NTEGRO, pero cambiaron metadatos del archivo
+    - fecha_modificacion: 2026-11-01T12:00:00+00:00 -> 2026-11-25T05:49:56+00:00
+  Reporte: registro\reportes\verificacion_0014_evidencia_txt.txt
+
+
+=== C13 Renombrado y editado (verificado con --como) ===
+$ python prototipo.py verificar archivos/informe.txt --como evidencia.txt
+[VERIFICACI�N] informe.txt
+  registrado en el bloque #1
+  Resultado: CONTENIDO_ALTERADO
+  ALERTA: el contenido del archivo fue alterado
+    - fecha_modificacion: 2026-11-01T12:00:00+00:00 -> 2026-11-25T05:49:56+00:00
+    - nombre: evidencia.txt -> informe.txt
+    - tamano_bytes: 116 -> 133
+  Reporte: registro\reportes\verificacion_0015_informe_txt.txt
+
+
+=== C14 Archivo registrado eliminado ===
+$ python prototipo.py verificar archivos/evidencia.txt
+[VERIFICACI�N] evidencia.txt
+  registrado en el bloque #1
+  Resultado: ARCHIVO_NO_ENCONTRADO
+  ALERTA: el archivo registrado no se encuentra
+  Reporte: registro\reportes\verificacion_0016_evidencia_txt.txt
+
+
+=== C15 Archivo que nunca fue registrado ===
+$ python prototipo.py verificar archivos/nuevo.txt
+[VERIFICACI�N] nuevo.txt
+  Resultado: SIN_REGISTRO
+  El archivo no tiene un registro previo en la cadena
+  Motivo: no hay un registro con ese nombre ni con ese contenido
+  Reporte: registro\reportes\verificacion_sinbloque_20261125T054958_717226Z_nuevo_txt.txt
+
+
+=== C16 Cadena sin manipular ===
+$ python prototipo.py validar
+[VALIDACI�N] Cadena v�lida: 17 bloques
+
+
+=== C17 Metadato editado a mano en cadena.json ===
+$ python prototipo.py validar
+[VALIDACI�N] Cadena COMPROMETIDA: contenido del bloque #1 alterado
+
+
+=== C18 hash_contenido editado a mano en cadena.json ===
+$ python prototipo.py verificar archivos/evidencia.txt
+[VERIFICACI�N] evidencia.txt
+  Resultado: CADENA_COMPROMETIDA
+  ALERTA: la cadena de registro fue manipulada; no es confiable
+  Motivo: contenido del bloque #1 alterado
+  Reporte: registro\reportes\verificacion_sinbloque_20261125T055000_753568Z_evidencia_txt.txt
+
+
+=== C19 Bloque intermedio eliminado ===
+$ python prototipo.py validar
+[VALIDACI�N] Cadena COMPROMETIDA: �ndice fuera de secuencia en la posici�n 4 (�bloque eliminado o insertado?)
+
+
+=== C20 Archivo falsificado y cadena recalculada (sin ancla) ===
+$ python prototipo.py verificar archivos/evidencia.txt
+[VERIFICACI�N] evidencia.txt
+  registrado en el bloque #1
+  Resultado: INTEGRO
+  INTEGRIDAD CONFIRMADA: contenido y metadatos sin cambios
+  Reporte: registro\reportes\verificacion_0017_evidencia_txt.txt
+
+
+=== C21 Mismo ataque, verificado con el ancla externa ===
+$ python prototipo.py verificar archivos/evidencia.txt --ancla ancla_fuera_del_equipo.txt
+[VERIFICACI�N] evidencia.txt
+  Resultado: CADENA_COMPROMETIDA
+  ALERTA: la cadena de registro fue manipulada; no es confiable
+  Motivo: el bloque #2 no coincide con el ancla externa (cadena reescrita)
+  Reporte: registro\reportes\verificacion_sinbloque_20261125T055002_075233Z_evidencia_txt.txt
+
+$ python prototipo.py exportar
+[EXPORTAR] 17 bloques -> registro\historial.csv
+

@@ -1,0 +1,16 @@
+REPORTE DE VERIFICACIÓN DE INTEGRIDAD
+============================================================
+Fecha (UTC):        2026-11-25T05:49:53+00:00
+Archivo:            foto.bin
+Responsable:        penal (LauraPenaloza)
+Resultado:          CONTENIDO_ALTERADO
+                    ALERTA: el contenido del archivo fue alterado
+
+Registrado en el bloque #2
+  hash_contenido:   9bf2f95779a03e0e5410f6f0793ee422a392b555b9f380113ea9c2c5e097871b
+  hash_metadatos:   72168ea4337f6dbcb9df05cd6dda0ea14af746a7550ffe6bf59c553684a895f7
+Estado actual
+  hash_contenido:   d88fb84269adff84fc37396fae74d36ae65c64ba8ae4cb2adab9445bb8f2a6e2
+  hash_metadatos:   72168ea4337f6dbcb9df05cd6dda0ea14af746a7550ffe6bf59c553684a895f7
+
+Esta verificación quedó registrada en el bloque #8.

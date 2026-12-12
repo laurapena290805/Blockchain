@@ -1,0 +1,19 @@
+REPORTE DE VERIFICACIÓN DE INTEGRIDAD
+============================================================
+Fecha (UTC):        2026-11-25T05:49:54+00:00
+Archivo:            evidencia_final.txt
+Responsable:        penal (LauraPenaloza)
+Resultado:          METADATOS_MODIFICADOS
+                    CONTENIDO ÍNTEGRO, pero cambiaron metadatos del archivo
+
+Registrado en el bloque #1
+  hash_contenido:   9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9
+  hash_metadatos:   a128ef4a9b1250345d0d8dd94f22744442909b6543230f0cffd290dff4561c26
+Estado actual
+  hash_contenido:   9641c21340892b19def43434d32550340b207d9f5f3e29d4a4fd65fc8428b3d9
+  hash_metadatos:   6c8e076f0c009b6fd3467d9e9cefbcb4ca32cd97b50ca4d0b503273f72745743
+
+Metadatos modificados:
+  nombre               evidencia.txt  ->  evidencia_final.txt
+
+Esta verificación quedó registrada en el bloque #10.

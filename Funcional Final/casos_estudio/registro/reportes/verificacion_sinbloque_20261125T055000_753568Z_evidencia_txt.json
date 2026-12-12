@@ -1,0 +1,13 @@
+{
+  "fecha": "2026-11-25T05:50:00+00:00",
+  "archivo": "evidencia.txt",
+  "responsable": "penal",
+  "equipo": "LauraPenaloza",
+  "resultado": "CADENA_COMPROMETIDA",
+  "motivo": "contenido del bloque #1 alterado",
+  "registrado": null,
+  "actual": null,
+  "campos_modificados": [],
+  "bloque_referencia": null,
+  "bloque_verificacion": null
+}

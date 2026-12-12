@@ -1,0 +1,25 @@
+2026-11-25T05:49:51+00:00 | REGISTRO     | evidencia.txt                | OK                     | bloque #1 | Investigador@LauraPenaloza
+2026-11-25T05:49:51+00:00 | REGISTRO     | foto.bin                     | OK                     | bloque #2 | Investigador@LauraPenaloza
+2026-11-25T05:49:51+00:00 | ANCLA        | cadena.json                  | GENERADA               | 2:d3fef0bd1b2a2560c7f571aeb441e777a902b7f74e781f8f18d56e4004c6e6ce
+2026-11-25T05:49:51+00:00 | VERIFICACION | evidencia.txt                | INTEGRO                | 
+2026-11-25T05:49:52+00:00 | VERIFICACION | evidencia.txt                | CONTENIDO_ALTERADO     | fecha_modificacion
+2026-11-25T05:49:52+00:00 | VERIFICACION | evidencia.txt                | CONTENIDO_ALTERADO     | fecha_modificacion, tamano_bytes
+2026-11-25T05:49:53+00:00 | VERIFICACION | evidencia.txt                | CONTENIDO_ALTERADO     | fecha_modificacion, tamano_bytes
+2026-11-25T05:49:53+00:00 | VERIFICACION | evidencia.txt                | CONTENIDO_ALTERADO     | 
+2026-11-25T05:49:53+00:00 | VERIFICACION | foto.bin                     | CONTENIDO_ALTERADO     | 
+2026-11-25T05:49:54+00:00 | VERIFICACION | evidencia.txt                | METADATOS_MODIFICADOS  | fecha_modificacion
+2026-11-25T05:49:54+00:00 | VERIFICACION | evidencia_final.txt          | METADATOS_MODIFICADOS  | nombre
+2026-11-25T05:49:55+00:00 | VERIFICACION | evidencia.pdf                | METADATOS_MODIFICADOS  | extension, nombre, tipo_mime
+2026-11-25T05:49:55+00:00 | VERIFICACION | evidencia.txt                | METADATOS_MODIFICADOS  | fecha_modificacion
+2026-11-25T05:49:56+00:00 | VERIFICACION | evidencia.txt                | INTEGRO                | 
+2026-11-25T05:49:56+00:00 | VERIFICACION | evidencia.txt                | METADATOS_MODIFICADOS  | fecha_modificacion
+2026-11-25T05:49:57+00:00 | VERIFICACION | informe.txt                  | CONTENIDO_ALTERADO     | fecha_modificacion, nombre, tamano_bytes
+2026-11-25T05:49:57+00:00 | VERIFICACION | evidencia.txt                | ARCHIVO_NO_ENCONTRADO  | 
+2026-11-25T05:49:58+00:00 | VERIFICACION | nuevo.txt                    | SIN_REGISTRO           | no hay un registro con ese nombre ni con ese contenido
+2026-11-25T05:49:59+00:00 | VALIDACION   | cadena.json                  | VALIDA                 | 17 bloques
+2026-11-25T05:50:00+00:00 | VALIDACION   | cadena.json                  | COMPROMETIDA           | contenido del bloque #1 alterado
+2026-11-25T05:50:00+00:00 | VERIFICACION | evidencia.txt                | CADENA_COMPROMETIDA    | contenido del bloque #1 alterado
+2026-11-25T05:50:01+00:00 | VALIDACION   | cadena.json                  | COMPROMETIDA           | índice fuera de secuencia en la posición 4 (¿bloque eliminado o insertado?)
+2026-11-25T05:50:01+00:00 | VERIFICACION | evidencia.txt                | INTEGRO                | 
+2026-11-25T05:50:02+00:00 | VERIFICACION | evidencia.txt                | CADENA_COMPROMETIDA    | el bloque #2 no coincide con el ancla externa (cadena reescrita)
+2026-11-25T05:50:02+00:00 | EXPORTACION  | historial.csv                | OK                     | 17 bloques

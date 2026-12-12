@@ -1,0 +1,33 @@
+{
+  "fecha": "2026-11-25T05:49:53+00:00",
+  "archivo": "foto.bin",
+  "responsable": "penal",
+  "equipo": "LauraPenaloza",
+  "resultado": "CONTENIDO_ALTERADO",
+  "motivo": null,
+  "registrado": {
+    "hash_contenido": "9bf2f95779a03e0e5410f6f0793ee422a392b555b9f380113ea9c2c5e097871b",
+    "hash_metadatos": "72168ea4337f6dbcb9df05cd6dda0ea14af746a7550ffe6bf59c553684a895f7",
+    "metadatos": {
+      "nombre": "foto.bin",
+      "extension": ".bin",
+      "tamano_bytes": 1048576,
+      "fecha_modificacion": "2026-11-01T12:00:00+00:00",
+      "tipo_mime": "application/octet-stream"
+    }
+  },
+  "actual": {
+    "hash_contenido": "d88fb84269adff84fc37396fae74d36ae65c64ba8ae4cb2adab9445bb8f2a6e2",
+    "hash_metadatos": "72168ea4337f6dbcb9df05cd6dda0ea14af746a7550ffe6bf59c553684a895f7",
+    "metadatos": {
+      "nombre": "foto.bin",
+      "extension": ".bin",
+      "tamano_bytes": 1048576,
+      "fecha_modificacion": "2026-11-01T12:00:00+00:00",
+      "tipo_mime": "application/octet-stream"
+    }
+  },
+  "campos_modificados": [],
+  "bloque_referencia": 2,
+  "bloque_verificacion": 8
+}

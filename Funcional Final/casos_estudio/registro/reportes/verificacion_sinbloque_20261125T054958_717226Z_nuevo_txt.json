@@ -1,0 +1,13 @@
+{
+  "fecha": "2026-11-25T05:49:58+00:00",
+  "archivo": "nuevo.txt",
+  "responsable": "penal",
+  "equipo": "LauraPenaloza",
+  "resultado": "SIN_REGISTRO",
+  "motivo": "no hay un registro con ese nombre ni con ese contenido",
+  "registrado": null,
+  "actual": null,
+  "campos_modificados": [],
+  "bloque_referencia": null,
+  "bloque_verificacion": null
+}
